@@ -12,4 +12,4 @@ gg
 
 ![](http://pngimg.com/uploads/apple/apple_PNG12437.png)
 
-![sss](http://pngimg.com/uploads/apple/apple_PNG12437.png)
+![sss](http://pngimg.com/uploads/apple/apple_PNG12437.png?raw=true)
