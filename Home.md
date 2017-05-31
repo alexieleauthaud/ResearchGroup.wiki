@@ -9,3 +9,5 @@ gg
 ![](https://static.pexels.com/photos/39803/pexels-photo-39803.jpeg)
 
 ![test](http://example.com/images/logo.png)
+
+![](http://pngimg.com/uploads/apple/apple_PNG12437.png)
